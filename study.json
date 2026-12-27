@@ -1,0 +1,62 @@
+{
+  "course": "https://github.com/Mehdi-Kn/genomicslab/tree/de5f8d10df63724e44eca9c96df3f6c636b3d0f1",
+  "commands": [
+    [
+      "python",
+      "scripts/generate_data.py"
+    ],
+    [
+      "Rscript",
+      "--vanilla",
+      "modules/04_biological_statistics/case.R"
+    ],
+    [
+      "python",
+      "modules/04_biological_statistics/case.py"
+    ],
+    [
+      "python",
+      "modules/public/run.py"
+    ],
+    [
+      "python",
+      "scripts/audit.py"
+    ]
+  ],
+  "tables": {
+    "plant_exact.tsv": "9b9e5ac8b3bef0aca0a46732cdc0bf338028251a6c575ec2673ba7be5e56dcd4",
+    "plant_welch.tsv": "12a942176194d72cae607904a9c1da8163b135c8e342dfe3ec2fd173a76b0932",
+    "public01.tsv": "a4253b72d5840a34432969fe762522ebf8f5850efc0c694725bb9d3f12dd67be",
+    "public02.tsv": "c7c3f13ec7979f9116be3351287183c31a00ff69eebe118f0c3392f3242c948f",
+    "public03.tsv": "44cdb036362b9cc5eb1358c8ae582ebe930bc7390792f61b7a0d21c8643b37e6",
+    "public04.tsv": "a18519388e7f0b1dd019973ac14285ce83ed6a1986e81c48156465b5a8f32e5f",
+    "public05.tsv": "fed62546dc825687357493263e6bf0bf646265c6e231cec8fcad1a86b5b8de49",
+    "public06.tsv": "6b2020a0b8e40065adc253ba8da04f00c4863d6adf0c88a7aef2ad02e633d0d5",
+    "public07.tsv": "61ab95ef0a38e035ba75769eb71289af9da0878c0849d8ce95602a38d42205f9",
+    "public08.tsv": "8658d970638db8a314fe0de047ca95736363e362514ae9e2e35621c3721a2621",
+    "public09.tsv": "92d7640dbbf971a52f2bc7aa9b67fc324b25131a1dc956f19670fe8c78fbe474",
+    "public10.tsv": "696eb77b09c5591aac82139923c01970283f42a5c156e089897a72dc3ba66037",
+    "public11.tsv": "4c7ac23fddb79306e3f353af19beb15dbcec5dfcbe05c1fd529418b3c5319bd8",
+    "public12.tsv": "0bd60f0617f4f780e5551f7354924d21f7db9ccd5138723099e223652a4b66a5",
+    "public13.tsv": "5e2f3a20fab394d9bbbb8d89657d3ca03379c3a27618d5fa61131aa18be2d193",
+    "public14.tsv": "a5454928db384180b497af75848c5c12504817371e3a4799d320a93cf1d26278",
+    "checks.tsv": "f8126b9965e4646ecea4c6901cf7552fe0c5efa5756a5ad2fedab40d9bbb25fd"
+  },
+  "figures": [
+    "checks.png",
+    "public01.png",
+    "public02.png",
+    "public03.png",
+    "public04.png",
+    "public05.png",
+    "public06.png",
+    "public07.png",
+    "public08.png",
+    "public09.png",
+    "public10.png",
+    "public11.png",
+    "public12.png",
+    "public13.png",
+    "public14.png"
+  ]
+}

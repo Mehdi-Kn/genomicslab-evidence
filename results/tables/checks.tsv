@@ -1,0 +1,11 @@
+claim	unit	calculated	reported	tolerance	difference	status
+PBMC fresh 1	reads	415743030	416000000	500000	-256970	within
+PBMC fresh 2	reads	412431648	412000000	500000	431648	within
+PBMC frozen 1	reads	464408860	465000000	500000	-591140	outside
+PBMC frozen 2	reads	476456400	476000000	500000	456400	within
+Total small variants	alleles	125484020	125484020	0	0	within
+Total SVs	loci	173366	173366	0	0	within
+Drought P < 0.01	genes	12523	12523	0	0	within
+Drought P < 0.05	genes	13250	12523	0	727	outside
+Soil totals	sequences	334359	334356	0	3	outside
+Plant families	families	32986	32986	0	0	within

@@ -1,0 +1,15 @@
+module	primary_analysis	input	checked	unverified	source_keys	result_file
+01	Reanalysis	Repeated animal measurements	45 of 50 chicks measured on day 21	Reason for missed visits	ChickWeight	results/tables/public01.tsv
+02	Reanalysis	Individual animal measurements	Mean supplement difference by dose	Equivalence of supplements	ToothGrowth	results/tables/public02.tsv
+03	Reanalysis	Individual flower measurements	37 flowers in the overlapping range	Accuracy in a new collection	iris	results/tables/public03.tsv
+04	Reanalysis	Individual plant weights	Two tests agree on one adjusted contrast	Treatment mechanism	PlantGrowth	results/tables/public04.tsv
+05	Reanalysis	Four library summaries	One total outside rounding tolerance	Cause of the discrepancy	10326076	results/tables/public05.tsv
+06	Reproduction	Cohort counts	125,484,020 alternate alleles	Accuracy of variant discovery	9439720	results/tables/public06.tsv
+07	Reproduction	Cohort counts	173,366 structural variant loci	Long-read sensitivity	9439720	results/tables/public07.tsv
+08	Reproduction	Published gene comparisons	12,523 genes at the methods cutoff	Original model fit and adjusted P values	t3.xlsx	results/tables/public08.tsv
+09	Reanalysis	Four library summaries	435 fewer genes per median cell on average after freezing	Generalization beyond one donor	10326076	results/tables/public09.tsv
+10	Reanalysis	Six soil group means	Direction differs by land use	Effect of river distance alone	9082682	results/tables/public10.tsv
+11	Reanalysis	Three archive records	Resolution ranges from 0.48 to 1.50 Å	Local model accuracy	1CRN,1EJG,3NIR	results/tables/public11.tsv
+12	Reanalysis	Sequence totals in a table and text	Table sum exceeds narrative by three	Which total is correct	10890093	results/tables/public12.tsv
+13	Reanalysis	Twenty seedling group summaries	13 groups have higher observed than expected heterozygosity	Mating mechanism	4847172	results/tables/public13.tsv
+14	Reproduction	Gene family counts	32,986 families and four rounded shares	Evolutionary origin of private families	11096106	results/tables/public14.tsv

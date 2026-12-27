@@ -1,0 +1,4 @@
+species	n	min_cm	max_cm	shared_min_cm	shared_max_cm	inside
+setosa	50	1.0	1.9	4.5	5.1	0
+versicolor	50	3.0	5.1	4.5	5.1	21
+virginica	50	4.5	6.9	4.5	5.1	16

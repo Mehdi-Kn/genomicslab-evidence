@@ -1,0 +1,5 @@
+library	cells	reads_per_cell	million_reads	genes_median	in_cells_pct
+PBMC fresh 1	3942	105465	416	2094	93.5
+PBMC fresh 2	4336	95118	412	2030	93.2
+PBMC frozen 1	3820	121573	465	1590	73.7
+PBMC frozen 2	3920	121545	476	1664	81.7
